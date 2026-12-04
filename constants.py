@@ -1,10 +1,15 @@
-"""
-Constants.py contains all the constants that will be used for meta aspects like window sizing.
-As well as gameplay variables like player speed etc 
-"""
+# Meta constants 
 SCREEN_WIDTH = 1280
 SCREEN_HEIGHT = 720
-PLAYER_RADIUS = 20
 LINE_WIDTH = 2
+
+# Player constants 
+PLAYER_RADIUS = 20
 PLAYER_TURN_SPEED = 300
 PLAYER_SPEED = 200
+
+# Asteroid constants 
+ASTEROID_MIN_RADIUS = 20
+ASTEROID_KINDS = 3
+ASTEROID_SPAWN_RATE_SECONDS = 0.8
+ASTEROID_MAX_RADIUS = ASTEROID_MIN_RADIUS * ASTEROID_KINDS
