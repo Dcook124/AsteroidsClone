@@ -1,0 +1,4 @@
+- Scoring system  
+- Sounds when shooting, asteroid splitting, dying
+- Add a background image 
+- Add a 2nd weapon
